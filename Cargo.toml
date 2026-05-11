@@ -1,0 +1,17 @@
+[package]
+name = "aes-kcmvp"
+version = "0.1.0"
+edition = "2021"
+description = "AES-128/192/256 (FIPS-197) with ECB/CBC/CTR/OFB/CFB/GCM modes — KCAVP-validated"
+license = "MIT"
+repository = "https://github.com/jimbo111/aes-kcmvp"
+readme = "README.md"
+keywords = ["aes", "crypto", "fips-197", "kcmvp", "kcavp"]
+categories = ["cryptography", "no-std"]
+
+[lib]
+name = "aes_kcmvp"
+path = "src/lib.rs"
+
+[dependencies]
+zeroize = { version = "1.8", features = ["derive"] }
