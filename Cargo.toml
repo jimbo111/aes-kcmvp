@@ -7,7 +7,7 @@ license = "MIT"
 repository = "https://github.com/jimbo111/aes-kcmvp"
 readme = "README.md"
 keywords = ["aes", "crypto", "fips-197", "kcmvp", "kcavp"]
-categories = ["cryptography", "no-std"]
+categories = ["cryptography"]
 
 [lib]
 name = "aes_kcmvp"
