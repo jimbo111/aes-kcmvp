@@ -15,7 +15,7 @@ these modes behind a small API with one dependency (`zeroize`).
 >
 > Passed KCAVP, the algorithm-validation toolkit of Korea's KCMVP scheme. This module clears the
 > AES portion of the KCAVP test suite distributed by Korea's National Security Research Institute
-> (NSR): 72 AESVS categories and 6 GCMVS categories. The certificate image will be added at
+> (NSR) — 72 AESVS categories and 6 GCMVS categories. The certificate image will be added at
 > `docs/kcavp-certificate.png`.
 >
 > KCAVP checks algorithm outputs against test vectors. It is not a validation of a cryptographic
